@@ -1,6 +1,6 @@
 cask "pruneo" do
-  version "2.0.0"
-  sha256 "bf2781b54c34fe3b8ad5b23f1f1958d4d34d4e779717537f92ea54caa59cb907"
+  version "2.1.0"
+  sha256 "7899c77dd598adee31b6aedc575959ae3a5aeb54c31eb9083c17828a158c6969"
 
   # Siempre baja la última versión publicada; el contador de pruneo.app la registra como «brew».
   url "https://pruneo.app/d?ref=brew&v=#{version}"
